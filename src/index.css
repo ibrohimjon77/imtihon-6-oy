@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.body {
+  font-family: sans-serif;
+  background: #FCF8F6;
+  padding: 40px 70px;
+}
+
+.desert {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.asosiy {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-right: px;
+}
+
+.card {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+ 
+}
+
+.img {
+  width: 250px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+ 
+}
+
+.category {
+  color: #87635A;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.name {
+  margin: 5px 0;
+}
+.price {
+  color: #C73B0F;
+  font-weight: 600;
+}
+.savatcha {
+  width: 384px;
+  height: 299px;
+  background:#FFFFFF;
+}
+.savatcha span{
+  color:#C73B0F;
+}
+.img1 p{
+  padding-top: 50px;
+  color:#87635A;
+}
+.img1{
+  text-align: center;
+}
+.your{
+  padding-left: 30px;
+}
+
+/* Kichik ekranlar uchun (telefon) */
+@media (max-width: 1000px) {
+  .asosiy {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .asosiy {
+    grid-template-columns: 1fr;
+  }
+}
+
+.main{
+  display: flex;
+  justify-content: space-between;
+}
+.cart-btn{
+  position: absolute;
+  left:70px ;
+  top: -25px;
+  border: none;
+  border-radius:50px;
+  width: 130px;
+  height: 40px;
+  text-align: center;
+}
+.btn{
+  position: relative;
+}
+.ochirish{
+  color:white;
+  width: 70px;
+  height: 25px;
+  border:none;
+  border-radius: 25px;
+  background: red;
+}
+ul{
+  list-style: none;
+  margin-left: 20px;
+}
+.total{
+  margin-left: 20px;
+}
+.clear{
+  background: orange;
+  width: 100%;
+  height: 35px;
+  border:none;
+  border-radius:50px;
+  font-size: 20px;
+  color:white;
+}
+.qoshish{
+  position: absolute;
+  margin-bottom:50px ;
+}
+.pilus{
+  font-size: 20px;
+
+}
+.minus{
+font-size: 20px;
+}
