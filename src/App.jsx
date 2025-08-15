@@ -36,7 +36,7 @@ function App() {
     <div className="body">
       <h1 className="desert">Desserts</h1>
       <div className="main">
-      
+
         <div className="asosiy">
           {data.map(({ id, name, image, category, price }) => {
             const quantity = getItemQuantity(id);
@@ -46,8 +46,7 @@ function App() {
 
                 <div className="btn">
                   <button
-                    className="cart-btn"
-                  >
+                    className="cart-btn">
                     {quantity === 0 ? (
                       <>
                         <img src={rasm1} alt="" />
@@ -59,9 +58,9 @@ function App() {
                             })}>
                           Add to Cart
                         </span>
-                      </>) : (
-                      <>
-                        <span className="pilus"
+                      </>) :
+                       (<>
+                        <span className="minus"
                           onClick={() =>
                             dispatch({ type: "DECREMENT", payload: id })
                           }
@@ -69,7 +68,7 @@ function App() {
                           −
                         </span>
                         <span>{quantity}</span>
-                        <span className="minus"
+                        <span className="pilus"
                           onClick={() =>
                             dispatch({ type: "INCREMENT", payload: id })
                           }>
@@ -105,10 +104,7 @@ function App() {
                     {item.price * item.quantity}
                     <button className="ochirish"
                       onClick={() =>
-                        dispatch({ type: "REMOVE_ITEM", payload: item.id })
-                      }
-                     
-                    >
+                        dispatch({ type: "REMOVE_ITEM", payload: item.id })}>
                       O'chirish
                     </button>
                   </li>
